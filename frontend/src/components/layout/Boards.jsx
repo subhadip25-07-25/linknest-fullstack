@@ -1,25 +1,10 @@
 import React from "react";
-import {
-  Plus,
-  GraduationCap,
-  Code,
-  Clapperboard,
-  Gamepad2,
-  BriefcaseBusiness,
-  Palette,
-  Globe,
-} from "lucide-react";
-
+import boarddata from "../../data/boarddata";
+import { Plus } from "lucide-react";
 function Boards() {
-  const boards = [
-    { name: "Study & Learning", icon: GraduationCap },
-    { name: "Technology", icon: Code },
-    { name: "Entertainment", icon: Clapperboard },
-    { name: "Gaming", icon: Gamepad2 },
-    { name: "Career & Jobs", icon: BriefcaseBusiness },
-    { name: "Creativity & Design", icon: Palette },
-    { name: "General Resources", icon: Globe },
-  ];
+ 
+
+
 
   return (
     <div className="flex flex-col gap-4 mt-8">
@@ -36,7 +21,7 @@ function Boards() {
 
       {/* Board categories */}
       <div className="flex flex-col gap-3">
-        {boards.map((board) => {
+        {boarddata.map((board) => {
           const Icon = board.icon;
 
           return (
