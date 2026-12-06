@@ -4,7 +4,7 @@ import Boards from './Boards';
 import SidebarFooter from './SidebarFooter';
 function Sidebar() {
   return (
-    <aside className="w-64 min-h-screen bg-white border-r p-5 flex flex-col">
+    <aside className='w-64 h-screen shrink-0 sticky top-0 bg-white border-r p-5 flex flex-col'>
       <div className="flex items-center gap-2">
         <Link2 size={28} className="text-indigo-600" />
         <h1 className="text-2xl font-bold">LinkNest</h1>
@@ -28,7 +28,9 @@ function Sidebar() {
       </div>
        <Boards/>
        <br />
-       <SidebarFooter/>
+        <div className="mt-auto">
+  <SidebarFooter />
+</div>
     </aside>
   );
 }
