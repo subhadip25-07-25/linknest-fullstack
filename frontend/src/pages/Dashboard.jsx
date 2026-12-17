@@ -1,0 +1,35 @@
+import WelcomeBanner from '../components/layout/WelcomeBanner'
+import ExploreBoards from '../components/layout/ExploreBoards'
+import RecentlyAdded from '../components/layout/RecentlyAdded'
+import PlatformOverview from '../components/layout/PlatformOverview'
+import TrendingResources from '../components/layout/TrendingResources'
+import RecentActivity from '../components/layout/RecentActivity'
+function Dashboard(){
+  return (
+    <div>
+           <main className="p-6">
+
+          <div className="grid grid-cols-1 xl:grid-cols-[minmax(0,1fr)_340px] gap-4">
+
+            {/* Left Column */}
+            <div className="flex flex-col gap-8 min-w-0">
+              <WelcomeBanner />
+              <ExploreBoards />
+              <RecentlyAdded />
+            </div>
+
+            {/* Right Column */}
+            <aside className="flex flex-col gap-5 min-w-0">
+              <PlatformOverview />
+              <TrendingResources />
+              <RecentActivity />
+            </aside>
+
+          </div>
+
+        </main>
+    </div>
+  );
+
+}
+export default Dashboard
